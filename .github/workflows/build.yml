@@ -26,11 +26,11 @@ jobs:
 
     # 4. יצירת קובץ JAR להפעלה
     - name: Create JAR file
-      run: jar cfe hellowworld.jar hellowworld hellowworld.class
+      run: jar cfe calc.jar hellowworld calc.class
 
     # 5. העלאת קובץ ה-JAR כאורטיפקט להורדה
     - name: Upload JAR Artifact
       uses: actions/upload-artifact@v4
       with:
         name: runnable-jar
-        path: hellowworld.jar
+        path: calc.jar
