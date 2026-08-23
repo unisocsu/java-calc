@@ -11,4 +11,5 @@ public class calc {
 	in.close();
 	sum = number1 + number2;
 	System.out.println (sum);
-	
+	}
+}
