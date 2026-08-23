@@ -1,8 +1,8 @@
 import java.util.Scanner;
 
 public class calc {
-	public static void main(string [] args){
-    scanner in = new Scanner(System.in);
+	public static void main(String [] args){
+    Scanner in = new Scanner(System.in);
 	int number1, number2, sum;
 	System.out.println("הזן את המספר הראשון");
 	number1 = in.nextInt();
