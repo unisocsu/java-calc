@@ -9,7 +9,7 @@ public class calc {
 	System.out.println("הזן את המספר השני");
 	number2 = in.nextInt();
 	in.close();
-	sum = number1 + number2;
+	sum = number1 % number2;
 	System.out.println (sum);
 	}
 }
